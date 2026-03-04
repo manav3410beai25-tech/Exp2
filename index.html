@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisionEase — Premium Futuristic Eyewear</title>
+  <meta name="description"
+    content="VisionEase — premium futuristic eyewear designed to protect your eyes in a screen-driven world. Discover cinematic eye-care technology." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.ico" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Aesthetic Blurry Backgrounds -->
+  <div class="aesthetic-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="glow-orb orb-4"></div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="nav" id="navigation">
+    <a href="index.html" class="nav-logo">Vision<span>Ease</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="features.html" class="nav-link">Features</a></li>
+
+      <li><a href="products.html" class="nav-link">Shop All ♡</a></li>
+    </ul>
+    <!-- Mobile menu toggle -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+    </ul>
+  </div>
+
+  <!-- ==================== CINEMATIC HERO SECTION ==================== -->
+  <section class="hero-showcase" id="heroShowcase">
+
+    <!-- Fixed brand on the left -->
+    <div class="hero-brand" id="heroBrand">
+      <h1 class="brand-title" id="brandTitle">
+        <span class="brand-letter" style="--i:0">V</span><span class="brand-letter" style="--i:1">i</span><span
+          class="brand-letter" style="--i:2">s</span><span class="brand-letter" style="--i:3">i</span><span
+          class="brand-letter" style="--i:4">o</span><span class="brand-letter" style="--i:5">n</span><span
+          class="brand-letter accent" style="--i:6">E</span><span class="brand-letter accent"
+          style="--i:7">a</span><span class="brand-letter accent" style="--i:8">s</span><span
+          class="brand-letter accent" style="--i:9">e</span>
+      </h1>
+      <p class="brand-tagline" id="brandTagline">Smarter Vision. Healthier Eyes.</p>
+    </div>
+
+    <!-- Scroll-driven product slides (background) -->
+    <div class="hero-products-bg" id="heroProductsBg">
+      <div class="hero-product-slide active" data-index="0">
+        <video autoplay muted loop playsinline >
+          <source src="videos/lens1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-product-slide" data-index="1">
+        <video autoplay muted loop playsinline>
+          <source src="videos/mainspecs1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-product-slide" data-index="2">
+        <video autoplay muted loop playsinline>
+          <source src="videos/specs2.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-product-slide" data-index="3">
+        <video autoplay muted loop playsinline >
+          <source src="videos/specs3.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <!-- Dynamic text on the right (changes per product) -->
+    <div class="hero-dynamic-text" id="heroDynamicText">
+      <div class="dynamic-slide active" data-index="0">
+        <span class="dynamic-tag">✦ Signature Collection</span>
+        <h2>AuraLens Pro</h2>
+        <p>Our flagship smart glasses with adaptive blue-light filtering. Engineered for all-day digital comfort with
+          zero compromise on style.</p>
+        <a href="products.html" class="hero-cta-btn">Explore Collection →</a>
+      </div>
+      <div class="dynamic-slide" data-index="1">
+        <span class="dynamic-tag">✦ Blue Light Shield</span>
+        <h2>CrystalGuard</h2>
+        <p>Advanced multi-layer blue light blocking technology. Reduces eye fatigue by 67% while preserving true color
+          perception for creatives and professionals.</p>
+        <a href="products.html" class="hero-cta-btn">Shop Now →</a>
+      </div>
+      <div class="dynamic-slide" data-index="2">
+        <span class="dynamic-tag">✦ Anti-Reflective</span>
+        <h2>ClearVista</h2>
+        <p>Premium 9-layer anti-glare coating eliminates harsh reflections. Crystal-clear vision for long work sessions,
+          day or night.</p>
+        <a href="products.html" class="hero-cta-btn">Discover More →</a>
+      </div>
+      <div class="dynamic-slide" data-index="3">
+        <span class="dynamic-tag">✦ Ambient Tech</span>
+        <h2>LumiBar Ultra</h2>
+        <p>Intelligent ambient lighting that adapts to your content. Creates the perfect ergonomic workspace that your
+          eyes will love.</p>
+        <a href="products.html" class="hero-cta-btn">Learn More →</a>
+      </div>
+    </div>
+
+    <!-- Scroll progress dots -->
+    <div class="hero-progress" id="heroProgress">
+      <button class="progress-dot active" data-index="0" aria-label="Slide 1"></button>
+      <button class="progress-dot" data-index="1" aria-label="Slide 2"></button>
+      <button class="progress-dot" data-index="2" aria-label="Slide 3"></button>
+      <button class="progress-dot" data-index="3" aria-label="Slide 4"></button>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-cue" id="scrollCue">
+      <span>Scroll to explore</span>
+      <div class="scroll-cue-line"></div>
+    </div>
+
+  </section>
+
+  <!-- ==================== STATS BAR ==================== -->
+  <section class="home-stats" id="homeStats">
+    <div class="home-stats__bar">
+      <div class="home-stats__item">
+        <div class="home-stats__number" data-target="67">0</div>
+        <div class="home-stats__unit">%</div>
+        <div class="home-stats__label">Blue Light Blocked</div>
+      </div>
+      <div class="home-stats__item">
+        <div class="home-stats__number" data-target="50000">0</div>
+        <div class="home-stats__unit">+</div>
+        <div class="home-stats__label">Happy Customers</div>
+      </div>
+      <div class="home-stats__item">
+        <div class="home-stats__number" data-target="18">0</div>
+        <div class="home-stats__unit">g</div>
+        <div class="home-stats__label">Ultra-Light Frames</div>
+      </div>
+      <div class="home-stats__item">
+        <div class="home-stats__number" data-target="4.9">0</div>
+        <div class="home-stats__unit">★</div>
+        <div class="home-stats__label">Average Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== FIND YOUR STYLE ==================== -->
+  <section class="style-quiz" id="styleQuiz">
+    <div class="section-heading">
+      <div class="tag">Interactive</div>
+      <h2>Find Your Perfect Style</h2>
+      <p>Tell us about your lifestyle and we'll recommend the ideal VisionEase eyewear for you.</p>
+    </div>
+
+    <div class="quiz-container" id="quizContainer">
+      <!-- Step 1 -->
+      <div class="quiz-step active" data-step="1">
+        <h3 class="quiz-question">What's your primary screen activity?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="work" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">💻</span>
+            <span class="quiz-option__title">Work & Productivity</span>
+            <span class="quiz-option__desc">Office work, coding, spreadsheets</span>
+          </button>
+          <button class="quiz-option" data-value="creative" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🎨</span>
+            <span class="quiz-option__title">Creative & Design</span>
+            <span class="quiz-option__desc">Photo editing, video, illustration</span>
+          </button>
+          <button class="quiz-option" data-value="gaming" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🎮</span>
+            <span class="quiz-option__title">Gaming</span>
+            <span class="quiz-option__desc">Competitive or casual gaming sessions</span>
+          </button>
+          <button class="quiz-option" data-value="reading" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">📖</span>
+            <span class="quiz-option__title">Reading & Browsing</span>
+            <span class="quiz-option__desc">E-books, articles, social media</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="quiz-step" data-step="2">
+        <h3 class="quiz-question">How many hours per day are you on screens?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="light" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🌤️</span>
+            <span class="quiz-option__title">2–4 Hours</span>
+            <span class="quiz-option__desc">Light usage, occasional browsing</span>
+          </button>
+          <button class="quiz-option" data-value="moderate" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">☀️</span>
+            <span class="quiz-option__title">4–8 Hours</span>
+            <span class="quiz-option__desc">Standard workday screen time</span>
+          </button>
+          <button class="quiz-option" data-value="heavy" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🔥</span>
+            <span class="quiz-option__title">8–12 Hours</span>
+            <span class="quiz-option__desc">Extended sessions, multi-screen setup</span>
+          </button>
+          <button class="quiz-option" data-value="extreme" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">⚡</span>
+            <span class="quiz-option__title">12+ Hours</span>
+            <span class="quiz-option__desc">All-day digital immersion</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="quiz-step" data-step="3">
+        <h3 class="quiz-question">What's your style preference?</h3>
+        <div class="quiz-options quiz-options--style">
+          <button class="quiz-option quiz-option--visual" data-value="minimal" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">◻️</span>
+            <span class="quiz-option__title">Minimal & Clean</span>
+          </button>
+          <button class="quiz-option quiz-option--visual" data-value="bold" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">◼️</span>
+            <span class="quiz-option__title">Bold & Statement</span>
+          </button>
+          <button class="quiz-option quiz-option--visual" data-value="classic" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🔘</span>
+            <span class="quiz-option__title">Classic & Timeless</span>
+          </button>
+          <button class="quiz-option quiz-option--visual" data-value="sport" onclick="selectQuizOption(this)">
+            <span class="quiz-option__icon">🏃</span>
+            <span class="quiz-option__title">Sporty & Active</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="quiz-step" data-step="result">
+        <div class="quiz-result" id="quizResult">
+          <div class="quiz-result__badge">✦ Your Perfect Match</div>
+          <h3 class="quiz-result__title" id="resultTitle">AuraLens Pro</h3>
+          <p class="quiz-result__desc" id="resultDesc">Based on your choices, this is the ideal frame for your
+            lifestyle.</p>
+          <div class="quiz-result__features" id="resultFeatures">
+            <span>✓ Blue Light Shield</span>
+            <span>✓ Ultra-Light 18g</span>
+            <span>✓ Anti-Scratch</span>
+          </div>
+          <a href="products.html" class="hero-cta-btn" style="margin-top: 24px;">Shop This Style →</a>
+          <button class="quiz-restart" onclick="restartQuiz()">↻ Retake Quiz</button>
+        </div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="quiz-progress">
+        <div class="quiz-progress__fill" id="quizProgressFill"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== FEATURED PRODUCTS ==================== -->
+  <section class="home-products" id="homeProducts">
+    <div class="section-heading">
+      <div class="tag">Bestsellers</div>
+      <h2>Top Picks for You</h2>
+      <p>Our most loved products, trusted by thousands of happy customers worldwide.</p>
+    </div>
+
+    <div class="home-products__grid">
+      <div class="home-product-card">
+        <div class="home-product-card__img">
+          <img src="images/lens1.jpg" alt="Classic Blue Shield Glasses" />
+          <div class="home-product-card__badge">Bestseller</div>
+        </div>
+        <div class="home-product-card__body">
+          <h3>Classic Blue Shield</h3>
+          <p>Signature blue light blocking with 95% filtration. Sleek modern frame for everyday protection.</p>
+          <div class="home-product-card__footer">
+            <span class="home-product-card__price">₹129</span>
+            <span class="home-product-card__rating">★★★★★ 4.9</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-product-card">
+        <div class="home-product-card__img">
+          <img src="images/lensss.jpg" alt="Pro Gaming Elite Glasses" />
+          <div class="home-product-card__badge home-product-card__badge--new">New</div>
+        </div>
+        <div class="home-product-card__body">
+          <h3>Pro Gaming Elite</h3>
+          <p>Amber-tinted lenses with enhanced contrast. Built for marathon gaming sessions.</p>
+          <div class="home-product-card__footer">
+            <span class="home-product-card__price">₹69</span>
+            <span class="home-product-card__rating">★★★★★ 4.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-product-card">
+        <div class="home-product-card__img">
+          <img src="images/lens3.jpg" alt="CrystalView AR Lens" />
+          <div class="home-product-card__badge">Popular</div>
+        </div>
+        <div class="home-product-card__body">
+          <h3>CrystalView AR Lens</h3>
+          <p>7-layer anti-reflective coating eliminates 99.5% of glare. Crystal clarity anywhere.</p>
+          <div class="home-product-card__footer">
+            <span class="home-product-card__price">₹289</span>
+            <span class="home-product-card__rating">★★★★★ 4.9</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-products__cta">
+      <a href="products.html" class="cta-btn">View All Products →</a>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section class="how-it-works" id="howItWorks">
+    <div class="section-heading">
+      <div class="tag">Simple Process</div>
+      <h2>How VisionEase Works</h2>
+      <p>Three simple steps to healthier, more comfortable screen time.</p>
+    </div>
+
+    <div class="hiw-steps">
+      <div class="hiw-step">
+        <div class="hiw-step__number">01</div>
+        <div class="hiw-step__icon">🔍</div>
+        <h3>Choose Your Style</h3>
+        <p>Browse our collection and pick the frame that matches your lifestyle. Take our quiz for a personalized
+          recommendation.</p>
+      </div>
+      <div class="hiw-step__connector"></div>
+      <div class="hiw-step">
+        <div class="hiw-step__number">02</div>
+        <div class="hiw-step__icon">📦</div>
+        <h3>We Ship Free</h3>
+        <p>Every order ships free with tracked delivery. Premium packaging designed to protect your new eyewear.</p>
+      </div>
+      <div class="hiw-step__connector"></div>
+      <div class="hiw-step">
+        <div class="hiw-step__number">03</div>
+        <div class="hiw-step__icon">😊</div>
+        <h3>See the Difference</h3>
+        <p>Experience reduced eye strain within days. 67% of users report dramatically improved comfort in the first
+          week.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-heading">
+      <div class="tag">Reviews</div>
+      <h2>What Our Customers Say</h2>
+      <p>Real stories from people who transformed their screen experience.</p>
+    </div>
+
+    <div class="testimonials__grid">
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p class="testimonial-card__text">"I code 10+ hours a day and my eyes used to burn by evening. With VisionEase,
+          I can work late without any strain. Game changer."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">AK</div>
+          <div>
+            <div class="testimonial-card__name">Alex K.</div>
+            <div class="testimonial-card__role">Software Engineer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p class="testimonial-card__text">"The anti-glare lenses are incredible. I do photo editing and the color
+          accuracy is perfect. No more squinting at my monitor."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">SP</div>
+          <div>
+            <div class="testimonial-card__name">Sarah P.</div>
+            <div class="testimonial-card__role">Photographer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p class="testimonial-card__text">"My kids game a lot and I was worried about their eyes. These glasses are
+          stylish enough that they actually want to wear them!"</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">MR</div>
+          <div>
+            <div class="testimonial-card__name">Michael R.</div>
+            <div class="testimonial-card__role">Parent & Gamer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== EYE CARE TIPS ==================== -->
+  <section class="home-tips" id="homeTips">
+    <div class="section-heading">
+      <div class="tag">Eye Care</div>
+      <h2>Daily Tips for Healthier Eyes</h2>
+      <p>Small habits that make a big difference in your digital eye health.</p>
+    </div>
+
+    <div class="home-tips__grid">
+      <div class="home-tip-card" tabindex="0">
+        <div class="home-tip-card__front">
+          <span class="home-tip-card__icon">💧</span>
+          <h3>Blink More</h3>
+          <span class="home-tip-card__hint">Tap to learn more</span>
+        </div>
+        <div class="home-tip-card__back">
+          <p>We blink 66% less when using screens. Set a reminder to consciously blink every 20 minutes to keep eyes
+            lubricated and prevent dryness.</p>
+        </div>
+      </div>
+
+      <div class="home-tip-card" tabindex="0">
+        <div class="home-tip-card__front">
+          <span class="home-tip-card__icon">📐</span>
+          <h3>Optimal Distance</h3>
+          <span class="home-tip-card__hint">Tap to learn more</span>
+        </div>
+        <div class="home-tip-card__back">
+          <p>Keep screens 20–26 inches away and slightly below eye level. This reduces the strain on your focusing
+            muscles by up to 40%.</p>
+        </div>
+      </div>
+
+      <div class="home-tip-card" tabindex="0">
+        <div class="home-tip-card__front">
+          <span class="home-tip-card__icon">🌿</span>
+          <h3>Natural Light</h3>
+          <span class="home-tip-card__hint">Tap to learn more</span>
+        </div>
+        <div class="home-tip-card__back">
+          <p>Position your desk near a window. Natural light reduces the need for harsh artificial illumination and
+            helps regulate your circadian rhythm.</p>
+        </div>
+      </div>
+
+      <div class="home-tip-card" tabindex="0">
+        <div class="home-tip-card__front">
+          <span class="home-tip-card__icon">⏱️</span>
+          <h3>20-20-20 Rule</h3>
+          <span class="home-tip-card__hint">Tap to learn more</span>
+        </div>
+        <div class="home-tip-card__back">
+          <p>Every 20 minutes, look at something 20 feet away for 20 seconds. This simple habit prevents digital eye
+            strain more effectively than any product alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== FINAL CTA ==================== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-box">
+      <h2>Ready to See the Difference?</h2>
+      <p>Join 50,000+ people who chose to protect their eyes without sacrificing style. Start your VisionEase journey
+        today.</p>
+      <a href="products.html" class="cta-btn">Browse the Collection →</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">VisionEase</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="products.html">Products</a>
+      </div>
+      <div class="footer-text">Designed for your eyes ♡</div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 VisionEase. Crafted with care. All visuals for awareness purposes only.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ====== CINEMATIC HERO: Scroll-driven product showcase ======
+    (() => {
+      const heroSection = document.getElementById('heroShowcase');
+      const slides = document.querySelectorAll('.hero-product-slide');
+      const dynamicSlides = document.querySelectorAll('.dynamic-slide');
+      const dots = document.querySelectorAll('.progress-dot');
+      const scrollCue = document.getElementById('scrollCue');
+      const brandTitle = document.getElementById('brandTitle');
+      let currentIndex = 0;
+      let isTransitioning = false;
+      let lastScrollTime = 0;
+      const SCROLL_COOLDOWN = 1200; // ms between transitions
+
+      // --- Cinematic entrance animation ---
+      const letters = document.querySelectorAll('.brand-letter');
+      const tagline = document.getElementById('brandTagline');
+
+      // Animate letters on load
+      setTimeout(() => {
+        letters.forEach((letter, i) => {
+          setTimeout(() => {
+            letter.classList.add('visible');
+          }, 200 + i * 80);
+        });
+      }, 300);
+
+      // Animate tagline after letters
+      setTimeout(() => {
+        tagline.classList.add('visible');
+      }, 1500);
+
+      // Animate first dynamic slide
+      setTimeout(() => {
+        if (dynamicSlides[0]) dynamicSlides[0].classList.add('animate-in');
+        // Ensure first video plays
+        const firstVideo = slides[0]?.querySelector('video');
+        if (firstVideo) {
+          firstVideo.play().catch(e => {
+            console.warn("Initial video play failed, waiting for interaction", e);
+            // Manual play on first interaction fallback
+            const playOnInteract = () => {
+              firstVideo.play();
+              window.removeEventListener('click', playOnInteract);
+              window.removeEventListener('wheel', playOnInteract);
+              window.removeEventListener('touchstart', playOnInteract);
+            };
+            window.addEventListener('click', playOnInteract);
+            window.addEventListener('wheel', playOnInteract);
+            window.addEventListener('touchstart', playOnInteract);
+          });
+        }
+      }, 1800);
+
+      // Hide scroll cue after first scroll
+      function hideScrollCue() {
+        if (scrollCue) scrollCue.classList.add('hidden');
+      }
+
+      // Switch to a specific product slide
+      function goToSlide(index) {
+        if (index === currentIndex || isTransitioning) return;
+        if (index < 0 || index >= slides.length) return;
+
+        isTransitioning = true;
+        hideScrollCue();
+
+        // Handle video playback
+        const oldVideo = slides[currentIndex].querySelector('video');
+        if (oldVideo) oldVideo.pause();
+
+        const newVideo = slides[index].querySelector('video');
+        if (newVideo) {
+          newVideo.currentTime = 0;
+          newVideo.play().catch(e => console.warn("Video play error:", e));
+        }
+
+        // Remove active from old
+        slides[currentIndex].classList.remove('active');
+        slides[currentIndex].classList.add('exit');
+        dynamicSlides[currentIndex].classList.remove('active', 'animate-in');
+        dynamicSlides[currentIndex].classList.add('exit');
+        dots[currentIndex].classList.remove('active');
+
+        // Add active to new
+        slides[index].classList.add('active');
+        dynamicSlides[index].classList.add('active');
+        dots[index].classList.add('active');
+
+        // Animate in the new dynamic text
+        setTimeout(() => {
+          dynamicSlides[index].classList.add('animate-in');
+        }, 100);
+
+        // Clean up exit classes
+        const oldIndex = currentIndex;
+        setTimeout(() => {
+          if (slides[oldIndex]) slides[oldIndex].classList.remove('exit');
+          if (dynamicSlides[oldIndex]) dynamicSlides[oldIndex].classList.remove('exit');
+          isTransitioning = false;
+        }, 800);
+
+        currentIndex = index;
+      }
+
+      // Wheel handler for scroll-driven transitions
+      heroSection.addEventListener('wheel', (e) => {
+        const now = Date.now();
+        if (now - lastScrollTime < SCROLL_COOLDOWN) return;
+
+        if (e.deltaY > 30) {
+          // Scroll down
+          if (currentIndex < slides.length - 1) {
+            e.preventDefault();
+            lastScrollTime = now;
+            goToSlide(currentIndex + 1);
+          }
+        } else if (e.deltaY < -30) {
+          // Scroll up
+          if (currentIndex > 0) {
+            e.preventDefault();
+            lastScrollTime = now;
+            goToSlide(currentIndex - 1);
+          }
+        }
+      }, { passive: false });
+
+      // Touch support for mobile
+      let touchStartY = 0;
+      heroSection.addEventListener('touchstart', (e) => {
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      heroSection.addEventListener('touchend', (e) => {
+        const touchEndY = e.changedTouches[0].clientY;
+        const diff = touchStartY - touchEndY;
+        const now = Date.now();
+        if (now - lastScrollTime < SCROLL_COOLDOWN) return;
+
+        if (diff > 50) {
+          if (currentIndex < slides.length - 1) {
+            lastScrollTime = now;
+            goToSlide(currentIndex + 1);
+          }
+        } else if (diff < -50) {
+          if (currentIndex > 0) {
+            lastScrollTime = now;
+            goToSlide(currentIndex - 1);
+          }
+        }
+      }, { passive: true });
+
+      // Dot clicks
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          goToSlide(parseInt(dot.dataset.index));
+        });
+      });
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+          const now = Date.now();
+          if (now - lastScrollTime < SCROLL_COOLDOWN) return;
+          if (currentIndex < slides.length - 1) {
+            lastScrollTime = now;
+            goToSlide(currentIndex + 1);
+          }
+        } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+          const now = Date.now();
+          if (now - lastScrollTime < SCROLL_COOLDOWN) return;
+          if (currentIndex > 0) {
+            lastScrollTime = now;
+            goToSlide(currentIndex - 1);
+          }
+        }
+      });
+    })();
+
+    // ====== Mobile menu ======
+    (() => {
+      const btn = document.getElementById('mobileMenuBtn');
+      const overlay = document.getElementById('mobileNavOverlay');
+      if (!btn || !overlay) return;
+
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('open');
+        overlay.classList.toggle('open');
+        document.body.style.overflow = overlay.classList.contains('open') ? 'hidden' : '';
+      });
+
+      overlay.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          btn.classList.remove('open');
+          overlay.classList.remove('open');
+          document.body.style.overflow = '';
+        });
+      });
+    })();
+    // ====== Animated Stats ======
+    (() => {
+      const statsSection = document.getElementById('homeStats');
+      if (!statsSection) return;
+      const numbers = statsSection.querySelectorAll('.home-stats__number');
+      let animated = false;
+
+      const observer = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting && !animated) {
+          animated = true;
+          numbers.forEach(num => {
+            const target = parseFloat(num.getAttribute('data-target'));
+            const duration = 2000;
+            const stepTime = 20;
+            const steps = duration / stepTime;
+            const increment = target / steps;
+            let current = 0;
+
+            const timer = setInterval(() => {
+              current += increment;
+              if (current >= target) {
+                clearInterval(timer);
+                num.innerText = target % 1 === 0 ? target : target.toFixed(1);
+              } else {
+                num.innerText = target % 1 === 0 ? Math.floor(current) : current.toFixed(1);
+              }
+            }, stepTime);
+          });
+        }
+      }, { threshold: 0.5 });
+      observer.observe(statsSection);
+    })();
+
+    // ====== Style Quiz ======
+    let currentStep = 1;
+    const totalSteps = 3;
+    const userAnswers = {};
+
+    window.selectQuizOption = function (btn) {
+      if (!btn) return;
+
+      // Remove active from siblings
+      const parent = btn.parentElement;
+      parent.querySelectorAll('.quiz-option').forEach(el => el.classList.remove('active'));
+      btn.classList.add('active');
+
+      const stepEl = btn.closest('.quiz-step');
+      const stepNum = parseInt(stepEl.getAttribute('data-step'));
+      userAnswers[stepNum] = btn.getAttribute('data-value');
+
+      setTimeout(() => {
+        stepEl.classList.remove('active');
+        if (stepNum < totalSteps) {
+          currentStep++;
+          document.querySelector(`.quiz-step[data-step="${currentStep}"]`).classList.add('active');
+          document.getElementById('quizProgressFill').style.width = `${(currentStep / totalSteps) * 100}%`;
+        } else {
+          showQuizResult();
+        }
+      }, 400);
+    };
+
+    function showQuizResult() {
+      document.querySelector('.quiz-step[data-step="result"]').classList.add('active');
+      document.getElementById('quizProgressFill').style.width = `100%`;
+
+      const title = document.getElementById('resultTitle');
+      const desc = document.getElementById('resultDesc');
+      const style = userAnswers[3];
+      const activity = userAnswers[1];
+
+      if (activity === 'gaming') {
+        title.innerText = 'Pro Gaming Elite';
+        desc.innerText = 'Amber-tinted lenses engineered for maximum contrast and eye comfort during marathon gaming sessions.';
+      } else if (style === 'minimal') {
+        title.innerText = 'ClearView Minimalist';
+        desc.innerText = 'Ultra-lightweight invisible frame design that blocks blue light without altering your look.';
+      } else if (style === 'bold') {
+        title.innerText = 'Statement Onyx';
+        desc.innerText = 'Chunky, premium acetate frames that make a statement while protecting your eyes.';
+      } else {
+        title.innerText = 'Classic Blue Shield';
+        desc.innerText = 'Our signature protective eyewear. Timeless design suitable for any environment.';
+      }
+    }
+
+    window.restartQuiz = function () {
+      // Reset state
+      currentStep = 1;
+      document.querySelectorAll('.quiz-option').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.quiz-step').forEach(el => el.classList.remove('active'));
+      document.querySelector('.quiz-step[data-step="1"]').classList.add('active');
+      document.getElementById('quizProgressFill').style.width = `33.33%`;
+    };
+
+    // Initialize progress bar width
+    if (document.getElementById('quizProgressFill')) {
+      document.getElementById('quizProgressFill').style.width = `33.33%`;
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products — VisionEase | Blue Light Glasses & Eye Care Solutions</title>
+    <meta name="description"
+        content="Browse the full VisionEase collection of blue light glasses, anti-glare lenses, monitor light bars, and ergonomic eye care accessories." />
+
+    <!-- Favicon — cross-browser support -->
+    <link rel="icon" href="favicon.png" />
+    <link rel="shortcut icon" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="products.css" />
+</head>
+
+<body>
+    <!-- Aesthetic Blurry Backgrounds -->
+    <div class="aesthetic-bg" aria-hidden="true">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="glow-orb orb-4"></div>
+    </div>
+
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="nav" id="navigation">
+        <a href="index.html" class="nav-logo">Vision<span>Ease</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="features.html" class="nav-link">Features</a></li>
+            <li><a href="products.html" class="nav-link">Shop All ♡</a></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile nav overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+        </ul>
+    </div>
+
+    <!-- ==================== PRODUCTS HERO ==================== -->
+    <section class="p-hero" id="p-hero">
+        <div class="p-hero__bg"></div>
+        <div class="p-hero__content">
+            <div class="hero-badge">✦ VisionEase Collection</div>
+            <h1>Our Products</h1>
+            <p>
+                Premium eye-care solutions crafted for the modern digital lifestyle.
+                Every product is designed to protect, comfort, and style.
+            </p>
+        </div>
+        <!-- Floating glasses decoration -->
+        <div class="p-hero__float-img p-hero__float-img--1">
+            <img src="images/blue-light-glasses.png" alt="" aria-hidden="true" />
+        </div>
+        <div class="p-hero__float-img p-hero__float-img--2">
+            <img src="images/anti-glare-lens.png" alt="" aria-hidden="true" />
+        </div>
+    </section>
+
+    <!-- ==================== FILTER TABS ==================== -->
+    <section class="p-filter" id="p-filter">
+        <div class="p-filter__inner">
+            <span class="p-filter__label">Browse by Category</span>
+            <div class="p-filter__tabs">
+                <a href="#eyewear" class="p-filter__tab p-filter__tab--active">👓 Eyewear</a>
+                <a href="#lenses" class="p-filter__tab">🔍 Lenses</a>
+                <a href="#lighting" class="p-filter__tab">💡 Lighting</a>
+                <a href="#accessories" class="p-filter__tab">🛡️ Accessories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EYEWEAR CATEGORY ==================== -->
+    <section class="p-category" id="eyewear">
+        <div class="p-category__header">
+            <div class="p-category__icon">👓</div>
+            <div>
+                <h2>Eyewear Collection</h2>
+                <p>Stylish frames engineered with advanced blue light filtering technology.</p>
+            </div>
+        </div>
+
+        <div class="p-grid">
+            <!-- Product 1: Classic Blue Light -->
+            <article class="p-card" id="prod-classic-blue">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__badge">Bestseller</div>
+                <div class="p-card__img">
+                    <img src="images/blue-light-glasses.png"
+                        alt="Classic blue light blocking glasses with sleek modern frame" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Blue Light</span>
+                        <span class="p-card__tag">UV400</span>
+                    </div>
+                    <h3>Classic Blue Shield</h3>
+                    <p>Our signature blue light blocking glasses. Sleek modern frame with advanced multi-layer lens
+                        coating that blocks 95% of harmful blue light.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$79</div>
+                        <div class="p-card__rating">★★★★★ <span>4.9</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ 95% Blue Light Block</span>
+                        <span>✓ Anti-Scratch Coating</span>
+                        <span>✓ Lightweight Frame</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 2: Pro Gaming -->
+            <article class="p-card" id="prod-gaming">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__badge p-card__badge--new">New</div>
+                <div class="p-card__img">
+                    <img src="images/hero-glasses.png"
+                        alt="Pro gaming glasses with amber-tinted blue light filtering lenses" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Gaming</span>
+                        <span class="p-card__tag">Amber Tint</span>
+                    </div>
+                    <h3>Pro Gaming Elite</h3>
+                    <p>Engineered for marathon gaming sessions. Amber-tinted lenses enhance contrast and reduce eye
+                        fatigue during extended screen time.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$99</div>
+                        <div class="p-card__rating">★★★★★ <span>4.8</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ Contrast Enhancement</span>
+                        <span>✓ Flexible Temples</span>
+                        <span>✓ Headset Compatible</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 3: Reading -->
+            <article class="p-card" id="prod-reading">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img">
+                    <img src="images/blue-light-glasses.png"
+                        alt="Elegant reading glasses with thin gold frame and blue light filter" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Reading</span>
+                        <span class="p-card__tag">Lightweight</span>
+                    </div>
+                    <h3>Elegant Reader</h3>
+                    <p>Refined thin-frame reading glasses with blue light protection. Perfect for book lovers and
+                        e-reader enthusiasts who read late into the night.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$69</div>
+                        <div class="p-card__rating">★★★★☆ <span>4.6</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ Ultra-Light 14g</span>
+                        <span>✓ Spring Hinges</span>
+                        <span>✓ Clear Blue Block</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== PARALLAX BREAK ==================== -->
+    <section class="p-parallax" id="p-break-1">
+        <div class="p-parallax__content">
+            <h2>Your Vision. Elevated.</h2>
+            <p>Every lens is precision-engineered to filter harmful light while maintaining true color accuracy.</p>
+        </div>
+    </section>
+
+    <!-- ==================== LENSES CATEGORY ==================== -->
+    <section class="p-category" id="lenses">
+        <div class="p-category__header">
+            <div class="p-category__icon">🔍</div>
+            <div>
+                <h2>Lens Technology</h2>
+                <p>Cutting-edge lens coatings and filters for maximum eye protection.</p>
+            </div>
+        </div>
+
+        <div class="p-grid">
+            <!-- Lens 1: Anti-Glare -->
+            <article class="p-card" id="prod-anti-glare">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__badge">Popular</div>
+                <div class="p-card__img">
+                    <img src="images/anti-glare-lens.png"
+                        alt="Premium anti-glare lens with multi-layer anti-reflective coating" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Anti-Glare</span>
+                        <span class="p-card__tag">Multi-Coat</span>
+                    </div>
+                    <h3>CrystalView AR Lens</h3>
+                    <p>7-layer anti-reflective coating eliminates 99.5% of glare. Experience crystal-clear vision in any
+                        lighting condition.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$49 <span>/pair</span></div>
+                        <div class="p-card__rating">★★★★★ <span>4.9</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ 7-Layer Coating</span>
+                        <span>✓ Smudge Resistant</span>
+                        <span>✓ Fits All Frames</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lens 2: Blue-Max Filter -->
+            <article class="p-card" id="prod-bluemax">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img">
+                    <img src="images/anti-glare-lens.png" alt="BlueMax filter lens with enhanced blue light blocking" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Blue Block</span>
+                        <span class="p-card__tag">Premium</span>
+                    </div>
+                    <h3>BlueMax Filter Lens</h3>
+                    <p>Medical-grade blue light filtration that blocks the most harmful 415-455nm wavelengths.
+                        Recommended by ophthalmologists worldwide.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$59 <span>/pair</span></div>
+                        <div class="p-card__rating">★★★★★ <span>5.0</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ Medical Grade</span>
+                        <span>✓ True Color</span>
+                        <span>✓ Impact Resistant</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lens 3: Adaptive Transition -->
+            <article class="p-card" id="prod-transition">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__badge p-card__badge--new">New</div>
+                <div class="p-card__img">
+                    <img src="images/anti-glare-lens.png"
+                        alt="Adaptive transition lens that adjusts tint based on lighting" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Adaptive</span>
+                        <span class="p-card__tag">Photochromic</span>
+                    </div>
+                    <h3>SmartTint Adaptive</h3>
+                    <p>Photochromic lenses that automatically adjust tint based on ambient lighting. Indoor clarity
+                        meets outdoor UV protection in one lens.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$89 <span>/pair</span></div>
+                        <div class="p-card__rating">★★★★☆ <span>4.7</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ Auto-Adjust Tint</span>
+                        <span>✓ UV400 Protection</span>
+                        <span>✓ All-Weather Lens</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== LIGHTING CATEGORY ==================== -->
+    <section class="p-category" id="lighting">
+        <div class="p-category__header">
+            <div class="p-category__icon">💡</div>
+            <div>
+                <h2>Ergonomic Lighting</h2>
+                <p>Create the perfect workspace with ambient lighting that protects your eyes.</p>
+            </div>
+        </div>
+
+        <div class="p-grid p-grid--2col">
+            <!-- Light 1: Monitor Bar -->
+            <article class="p-card p-card--wide" id="prod-monitor-bar">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__badge">Editor's Pick</div>
+                <div class="p-card__img">
+                    <img src="images/monitor-light-bar.png"
+                        alt="Sleek monitor light bar on a clean desk setup with ambient purple lighting" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Monitor Bar</span>
+                        <span class="p-card__tag">Adjustable</span>
+                    </div>
+                    <h3>AuraBar Pro</h3>
+                    <p>Premium monitor light bar with adjustable color temperature (2700K–6500K). Asymmetric optical
+                        design illuminates your desk without screen glare. Touch controls, auto-dimming sensor, and a
+                        sleek aluminum body.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$59</div>
+                        <div class="p-card__rating">★★★★★ <span>4.9</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ No Screen Glare</span>
+                        <span>✓ Auto-Dimming</span>
+                        <span>✓ USB-C Powered</span>
+                        <span>✓ Touch Controls</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Light 2: Desk Lamp -->
+            <article class="p-card p-card--wide" id="prod-desk-lamp">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img">
+                    <img src="images/dark-mode-screen.png"
+                        alt="Ambient desk setup with eye-friendly warm lighting and dark mode screen" />
+                    <div class="p-card__overlay">
+                        <span class="p-card__quick">Quick View</span>
+                    </div>
+                </div>
+                <div class="p-card__body">
+                    <div class="p-card__tags">
+                        <span class="p-card__tag">Desk Lamp</span>
+                        <span class="p-card__tag">Eye-Care</span>
+                    </div>
+                    <h3>SoftGlow Desk Lamp</h3>
+                    <p>Flicker-free LED desk lamp with 5 color temperatures and 10 brightness levels. Wide beam angle
+                        provides uniform, shadow-free illumination across your entire workspace.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$45</div>
+                        <div class="p-card__rating">★★★★☆ <span>4.5</span></div>
+                    </div>
+                    <div class="p-card__features">
+                        <span>✓ Flicker-Free</span>
+                        <span>✓ 50 Settings</span>
+                        <span>✓ Memory Function</span>
+                        <span>✓ Clamp Mount</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== PARALLAX BREAK 2 ==================== -->
+    <section class="p-parallax p-parallax--alt" id="p-break-2">
+        <div class="p-parallax__content">
+            <h2>Protect What Matters Most.</h2>
+            <p>Your vision enables everything you do. Give it the care it deserves with accessories engineered for
+                comfort.</p>
+        </div>
+    </section>
+
+    <!-- ==================== ACCESSORIES CATEGORY ==================== -->
+    <section class="p-category" id="accessories">
+        <div class="p-category__header">
+            <div class="p-category__icon">🛡️</div>
+            <div>
+                <h2>Accessories & Tools</h2>
+                <p>Essential add-ons to complete your eye-care ecosystem.</p>
+            </div>
+        </div>
+
+        <div class="p-grid p-grid--4col">
+            <!-- Acc 1: Screen Protector -->
+            <article class="p-card p-card--compact" id="prod-screen-protector">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img p-card__img--compact">
+                    <img src="images/anti-glare-lens.png" alt="Blue light filtering screen protector for laptop" />
+                </div>
+                <div class="p-card__body">
+                    <h3>ScreenShield Pro</h3>
+                    <p>Anti-blue-light screen protector for laptops. Easy bubble-free application.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$29</div>
+                        <div class="p-card__rating">★★★★☆ <span>4.4</span></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Acc 2: Clip-On -->
+            <article class="p-card p-card--compact" id="prod-clip-on">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img p-card__img--compact">
+                    <img src="images/blue-light-glasses.png" alt="Blue light clip-on lenses for existing glasses" />
+                </div>
+                <div class="p-card__body">
+                    <h3>ClipShield Blue</h3>
+                    <p>Clip-on blue light filter for your existing glasses. Universal fit design.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$19</div>
+                        <div class="p-card__rating">★★★★★ <span>4.7</span></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Acc 3: Eye Drops -->
+            <article class="p-card p-card--compact" id="prod-eye-drops">
+
+                <label class="heart-container" title="Like">
+                    <input type="checkbox" />
+                    <div class="heart-checkmark">
+                        <svg viewBox="0 0 256 256">
+                            <rect fill="none" height="256" width="256"></rect>
+                            <path
+                                d="M224.6,51.9a59.5,59.5,0,0,0-43-19.9,60.5,60.5,0,0,0-44,17.6L128,59.1l-7.5-7.4C97.2,28.3,59.2,26.3,35.9,47.4a59.9,59.9,0,0,0-2.3,87l83.1,83.1a15.9,15.9,0,0,0,22.6,0l81-81C243.7,113.2,245.6,75.2,224.6,51.9Z"
+                                stroke-width="20px" stroke="#fff" fill="none">
+                            </path>
+                        </svg>
+                    </div>
+                </label>
+
+                <div class="p-card__img p-card__img--compact">
+                    <img src="images/hero-glasses.png" alt="Soothing digital eye drops for screen users" />
+                </div>
+                <div class="p-card__body">
+                    <h3>HydraEye Drops</h3>
+                    <p>Preservative-free lubricating drops formulated for digital eye strain relief.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$15</div>
+                        <div class="p-card__rating">★★★★★ <span>4.8</span></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Acc 4: Lens Cleaner -->
+            <article class="p-card p-card--compact" id="prod-lens-cleaner">
+
+                <div class="heart-container" title="Like">
+                    <input type="checkbox" class="checkbox">
+                    <div class="svg-container">
+                        <svg viewBox="0 0 24 24" class="svg-outline" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Zm-3.585,18.4a2.973,2.973,0,0,1-3.83,0C4.947,16.006,2,11.87,2,8.967a4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,11,8.967a1,1,0,0,0,2,0,4.8,4.8,0,0,1,4.5-5.05A4.8,4.8,0,0,1,22,8.967C22,11.87,19.053,16.006,13.915,20.313Z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24" class="svg-filled" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.5,1.917a6.4,6.4,0,0,0-5.5,3.3,6.4,6.4,0,0,0-5.5-3.3A6.8,6.8,0,0,0,0,8.967c0,4.547,4.786,9.513,8.8,12.88a4.974,4.974,0,0,0,6.4,0C19.214,18.48,24,13.514,24,8.967A6.8,6.8,0,0,0,17.5,1.917Z">
+                            </path>
+                        </svg>
+                        <svg class="svg-celebrate" width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="10,10 20,20"></polygon>
+                            <polygon points="10,50 20,50"></polygon>
+                            <polygon points="20,80 30,70"></polygon>
+                            <polygon points="90,10 80,20"></polygon>
+                            <polygon points="90,50 80,50"></polygon>
+                            <polygon points="80,80 70,70"></polygon>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="p-card__img p-card__img--compact">
+                    <img src="images/anti-glare-lens.png" alt="Premium lens cleaning kit" />
+                </div>
+                <div class="p-card__body">
+                    <h3>PureLens Kit</h3>
+                    <p>Professional lens cleaning spray + microfiber cloth. Streak-free, safe for all coatings.</p>
+                    <div class="p-card__meta">
+                        <div class="p-card__price">$12</div>
+                        <div class="p-card__rating">★★★★☆ <span>4.5</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="p-why" id="p-why">
+        <div class="section-heading">
+            <div class="tag">Why VisionEase?</div>
+            <h2>Trusted by Thousands.</h2>
+        </div>
+
+        <div class="p-why__grid">
+            <div class="p-why__card">
+                <span class="p-why__icon">🔬</span>
+                <h3>Lab Tested</h3>
+                <p>Every lens undergoes rigorous spectral analysis to verify blue light blocking performance.</p>
+            </div>
+            <div class="p-why__card">
+                <span class="p-why__icon">🌍</span>
+                <h3>Eco-Friendly</h3>
+                <p>Sustainable materials and reduced plastic packaging because your eyes and the planet both matter.</p>
+            </div>
+            <div class="p-why__card">
+                <span class="p-why__icon">📦</span>
+                <h3>Free Shipping</h3>
+                <p>Complimentary tracked shipping on every order. Returns accepted within 30 days, no questions.</p>
+            </div>
+            <div class="p-why__card">
+                <span class="p-why__icon">💬</span>
+                <h3>Expert Support</h3>
+                <p>Our eye-care specialists are available 7 days a week to help you find the perfect solution.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS CTA ==================== -->
+    <section class="cta-section" id="p-cta">
+        <div class="cta-box">
+            <h2>Can't Decide? Start Here.</h2>
+            <p>
+                Our bestselling Blue Shield glasses are the perfect starting point.
+                95% blue light protection, stunning design, and all-day comfort.
+            </p>
+            <a href="#eyewear" class="cta-btn">Shop Bestsellers ↑</a>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-logo">VisionEase</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="features.html">Features</a>
+                <a href="products.html">Products</a>
+            </div>
+            <div class="footer-text">Designed for your eyes ♡</div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 VisionEase. Crafted with care. All visuals for awareness purposes only.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        (() => {
+            const btn = document.getElementById('mobileMenuBtn');
+            const overlay = document.getElementById('mobileNavOverlay');
+            if (!btn || !overlay) return;
+            btn.addEventListener('click', () => {
+                btn.classList.toggle('open');
+                overlay.classList.toggle('open');
+                document.body.style.overflow = overlay.classList.contains('open') ? 'hidden' : '';
+            });
+            overlay.querySelectorAll('a').forEach(a => {
+                a.addEventListener('click', () => {
+                    btn.classList.remove('open');
+                    overlay.classList.remove('open');
+                    document.body.style.overflow = '';
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
